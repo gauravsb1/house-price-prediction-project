@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+main_old.py
+input copy.csv
+output.csv
+
+.DS_Store
+model.pkl
+pipeline.pkl
+model.pkl
